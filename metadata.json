@@ -1,0 +1,5 @@
+{
+  "name": "TransitTactile",
+  "description": "A high-contrast, tactile-inspired bus stop information panel with real-time updates and accessibility features.",
+  "requestFramePermissions": []
+}
